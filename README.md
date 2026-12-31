@@ -11,7 +11,7 @@ My current resume
 
 ## how to update
 
-1. edit `resume.json` (put `**` around words to make them bold)
+1. edit `resume.json`
 2. `npm test` checks that `resume.json` is valid
 3. `npm run build` exports `index.html` and the PDF
 
