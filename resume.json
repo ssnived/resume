@@ -2,62 +2,92 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Nived Subbarayan",
-    "label": "QA Software Engineer | LI.FI",
+    "label": "QA Chapter Lead",
     "image": "https://github.com/ssnived/resume/blob/master/Nived_Subbarayan_Photo.jpg?raw=true",
     "email": "ssnived@gmail.com",
     "phone": "447438761405",
-    "summary": "QA Software Engineer with 7+ years of experience in Web2 and Web3 enterprises and startups, with a focus on high-quality release assurance, CI/CD pipeline deployment, and scalable test automation frameworks. Demonstrated success in remote-first and hybrid environments at international consultancies (Slalom, Accenture) and Web3 companies (LI.FI, Injective Labs, Chainlink Labs). Proficient across the full Quality Engineering stack, including framework development and tools such as Python, TypeScript, Playwright, PyTest, Docker, CI/CD, and infrastructure validation. Experienced building custom QA AI models and applying LLM tooling to catch quality issues earlier in the software development lifecycle. Open to remote-first, hybrid, and relocation-friendly opportunities.",
+    "summary": "QA Chapter Lead at **LI.FI** with 7+ years in quality assurance. Led and worked with teams at **Chainlink**, **Injective**, Slalom Build and Accenture, spanning Web3, finance, retail and government. Sets QA strategy, standards and release gates with engineering and product leaders, coaches engineers, and stays hands-on with AI agents and test automation. Currently scaling AI-assisted QA across teams. Open to remote or hybrid roles and relocation.",
     "location": {
       "region": "Barcelona, Spain | Full Working Rights in the UK and Spain"
     },
     "profiles": [
       {
         "network": "LinkedIn",
-        "username": "Nived Subbarayan",
+        "username": "linkedin.com/in/nived-subbarayan",
         "url": "https://www.linkedin.com/in/nived-subbarayan/"
       },
       {
         "network": "GitHub",
-        "username": "Nived Subbarayan",
+        "username": "github.com/ssnived",
         "url": "https://github.com/ssnived"
       }
     ]
   },
   "skills": [
     {
-      "name": "Languages",
-      "level": "Master",
+      "name": "AI",
       "keywords": [
-        "Python",
-        "TypeScript",
-        "JavaScript",
-        "C#",
-        "Java",
-        "SQL"
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "GitHub Copilot",
+        "T3 Code",
+        "Oh My Pi (OMP)",
+        "MCP",
+        "AI Agents",
+        "Claude Agent SDK",
+        "Claude API",
+        "Agentic Workflows",
+        "Prompt Engineering",
+        "LLM Evaluation"
       ]
     },
     {
-      "name": "Automation",
-      "level": "Master",
+      "name": "Web3 Testing",
+      "keywords": [
+        "Local Chain Testing",
+        "Anvil",
+        "Surfpool",
+        "Foundry",
+        "Hardhat",
+        "Ethers.js",
+        "Smart Contracts",
+        "Solidity",
+        "EVM",
+        "Solana",
+        "DeFi"
+      ]
+    },
+    {
+      "name": "Leadership",
+      "keywords": [
+        "People Management",
+        "QA Strategy",
+        "Coaching",
+        "Technical Mentoring",
+        "Stakeholder Management",
+        "Agile Coaching",
+        "Executive Presentations"
+      ]
+    },
+    {
+      "name": "Test Automation",
       "keywords": [
         "Playwright",
         "Cypress",
+        "Selenium",
         "Appium",
-        "SpecFlow",
-        "Postman",
         "PyTest",
-        "Docker",
-        "GitHub Actions",
-        "CI/CD"
+        "Postman",
+        "SpecFlow"
       ]
     },
     {
-      "name": "Testing Methodologies",
-      "level": "Master",
+      "name": "Testing Approach",
       "keywords": [
+        "Shift-Left Testing",
         "BDD",
         "TDD",
-        "Shift-Left Testing",
         "E2E Testing",
         "API Testing",
         "Regression Testing",
@@ -66,75 +96,38 @@
       ]
     },
     {
-      "name": "AI & Generative LLM",
-      "level": "Master",
+      "name": "CI/CD and Tools",
       "keywords": [
-        "Generative AI",
-        "AI-Assisted Test Automation",
-        "Prompt Engineering",
-        "LLM Evaluation",
-        "GitHub Copilot",
-        "Cursor AI",
-        "Claude API",
-        "MCP"
-      ]
-    },
-    {
-      "name": "Services",
-      "level": "Master",
-      "keywords": [
+        "GitHub Actions",
+        "GitLab",
+        "Docker",
         "AWS",
         "Azure",
-        "GitHub",
-        "GitLab",
-        "Bitbucket",
-        "Jira",
         "Grafana",
-        "AWS CloudWatch",
-        "Twilio"
+        "Jira"
       ]
     },
     {
-      "name": "Leadership",
-      "level": "Master",
-      "keywords": [
-        "Team Leadership",
-        "Technical Mentoring",
-        "Stakeholder Management",
-        "Agile Coaching",
-        "Technical Communication",
-        "Executive Presentations"
-      ]
-    },
-    {
-      "name": "Databases",
-      "level": "Intermediate",
+      "name": "Data",
       "keywords": [
         "PostgreSQL",
-        "MySql",
+        "MySQL",
         "MongoDB",
         "Redis",
-        "DBT",
-        "DBT Cloud",
         "Snowflake",
-        "DBeaver"
+        "dbt"
       ]
     },
     {
-      "name": "Web3",
-      "level": "Master",
+      "name": "Programming",
       "keywords": [
-        "Hardhat",
-        "Foundry",
-        "Solidity",
-        "Smart Contracts",
-        "EVM",
-        "DeFi",
-        "Ethers.js",
-        "Solana",
-        "Tron",
+        "TypeScript",
+        "Python",
+        "JavaScript",
+        "Java",
+        "C#",
         "Go",
-        "Rust"
+        "SQL"
       ]
     }
   ],
@@ -142,19 +135,37 @@
     {
       "company": "LI.FI",
       "name": "LI.FI",
+      "position": "QA Chapter Lead",
+      "location": "Barcelona, Spain (Remote)",
+      "url": "https://li.fi",
+      "startDate": "2026-06-01",
+      "highlights": [
+        "Manage and coach the QA chapter, running 1:1s and mentoring QA engineers on career growth, test strategy and AI-assisted testing",
+        "Drive QA vision, standards and roadmap with engineering and product leaders, aligning priorities across squads",
+        "Direct the team building AI agents on the Claude Agent SDK and MCP that turn tickets into test plans, generate Playwright and Postman tests, run exploratory browser tests and trace defects to root cause",
+        "Test swap and bridge transactions on local chains, using Anvil for EVM and Surfpool for Solana",
+        "Scaled AI review of pull requests across backend, smart contract, frontend and partner-facing teams, checking them against each ticket's acceptance criteria",
+        "Built a readiness gate that tests new blockchains before they are enabled and catches unsupported routes",
+        "Led daily monitoring of swap routes and an AI triage agent that replays failed transactions and sends its findings and evidence to the owning team",
+        "Set guardrails for AI agents in CI, including least-privilege access, approval gates and evidence redaction"
+      ],
+      "summary": "Cross-chain swap and bridge infrastructure, used by Robinhood Wallet, MetaMask, Phantom and Binance.",
+      "pinned": true
+    },
+    {
+      "company": "LI.FI",
+      "name": "LI.FI",
       "position": "QA Engineer",
       "location": "Barcelona, Spain (Remote)",
       "url": "https://li.fi",
       "startDate": "2025-09-01",
-      "endDate": "",
+      "endDate": "2026-06-30",
       "highlights": [
-        "Built custom QA AI models to catch quality issues earlier in the software development lifecycle",
-        "Own automated test frameworks for LI.FI's cross-chain bridging and swapping infrastructure, supporting reliable flows across 800+ integrated partners",
-        "Lead end-to-end and integration testing across APIs, smart contract interactions, and multi-chain transaction paths",
-        "Partner with engineering and product teams to define acceptance criteria, strengthen release gates, and improve defect traceability",
-        "Drive QA strategy through CI/CD integration, coverage expansion, and AI-assisted quality workflows using Claude API, Cursor, and MCP"
+        "Owned the automated test frameworks for cross-chain swaps and bridging on EVM and non-EVM networks, supporting 800+ partners",
+        "Led end-to-end, API and smart contract testing, and designed regression suites for new chain integrations and partner onboarding",
+        "Defined acceptance criteria and strengthened release gates with engineering and product, adding automated tests and AI quality checks to CI/CD",
+        "Built AI-assisted QA workflows with the Claude API, Cursor and MCP to catch issues earlier in development"
       ],
-      "summary": "LI.FI is a leading cross-chain bridging aggregator and DeFi infrastructure provider, offering a unified API for swaps, bridging, and any on-chain action. Integrated by major wallets and protocols including Robinhood Wallet, MetaMask, and Phantom.",
       "pinned": true
     },
     {
@@ -166,13 +177,11 @@
       "startDate": "2024-09-01",
       "endDate": "2025-09-30",
       "highlights": [
-        "Designing, implementing, and maintaining robust automated test frameworks for Injective's core layer-1 blockchain and DeFi protocols",
-        "Conducting end-to-end testing for smart contract functionality, governance modules, cross-chain interactions, and transaction flows",
-        "Writing and executing Python-based test suites to validate protocol behavior across multiple network environments",
-        "Collaborating closely with engineering and product teams to identify bugs, improve developer workflows, and ensure release quality",
-        "Driving improvements in QA strategy, including test coverage metrics, CI/CD pipeline integration, and error traceability"
+        "Designed, built and maintained automated test frameworks for the core blockchain and its DeFi protocols in Python (PyTest) and Go",
+        "Owned end-to-end testing of smart contracts, governance, staking and cross-chain (IBC) transactions across multiple network environments",
+        "Improved release confidence by adding coverage metrics and validation checks to CI/CD pipelines"
       ],
-      "summary": "Injective Labs is the core contributor to the Injective blockchain, a highly-performant layer-1 protocol built for decentralized finance. It enables advanced trading capabilities such as orderbook-based DEXs, perpetual futures, and cross-chain interoperability through smart contract infrastructure.",
+      "summary": "The company behind Injective, a layer-1 blockchain built for decentralised finance.",
       "pinned": true
     },
     {
@@ -184,11 +193,11 @@
       "startDate": "2024-06-01",
       "endDate": "2024-10-01",
       "highlights": [
-        "Hired as a QA Software Engineer to help ensure reliability of the products being developed, automate tests and assist in building out test tooling in Go",
-        "Engaged in meaningful discussions and built a network within the Web3 community, connecting with key professionals in the industry",
-        "Acquired a solid understanding of Web3 networks and the functionalities and use cases of Oracles"
+        "Developed automated tests for Chainlink's oracle infrastructure, verifying the reliability of products in development",
+        "Built reusable Go tooling for oracle validation, strengthening test coverage across the network",
+        "Expanded testing of smart contract data feeds with the engineering team, finding and documenting edge cases"
       ],
-      "summary": "Chainlink Labs is the leading provider of secure and reliable Web3 services that have enabled trillions of dollars in transaction value across DeFi, insurance, gaming, NFTs, and other major industries. Chainlink Web3 services enhance smart contracts by connecting them to real-world data sources and off-chain computation across any blockchain and provide global enterprises with a universal gateway to all blockchains. Chainlink Labs is dedicated to the development and integration of Chainlink as the industry-standard Web3 services platform connecting the world to blockchains.",
+      "summary": "Oracle network that connects smart contracts to real-world data.",
       "pinned": true
     },
     {
@@ -200,11 +209,12 @@
       "startDate": "2021-08-05",
       "endDate": "2024-05-05",
       "highlights": [
-        "Lead Quality Engineer involved in architecting and implementing 'shift left' modern quality solutions in multiple projects spanning from web applications, mobile applications, database modernisations and infrastructure modernisations",
-        "Proficient in working in cross functional teams and coaching Software, Data, Platform and other Quality Engineers on best quality practices throughout the whole software development lifecycle",
-        "Demonstrated exceptional leadership and architectural skills which led to a role promotion from Senior Quality Engineer to Quality Engineering Architect"
+        "Promoted from Senior Quality Engineer to Quality Engineering Architect for leadership and architecture skills",
+        "Led functional testing for a nationwide government census application used by over 20 million people, building its Selenium automation and coaching developers to prepare for peak load",
+        "Led a quality engineering team testing a financial services client's mobile and web apps with SpecFlow and Appium, hitting every release deadline in 2023 and building an API test template for all of its backend repositories",
+        "Directed quality strategy for retail and energy clients across web applications, a notification service, and a Snowflake and dbt data platform",
+        "Coached software, data, platform and quality engineers on shift-left testing and quality practices"
       ],
-      "summary": "Slalom is a modern consulting firm focused on strategy, technology, and business transformation. Slalom redefines what's possible and create what's next.",
       "pinned": true
     },
     {
@@ -216,278 +226,8 @@
       "startDate": "2019-03-03",
       "endDate": "2021-08-05",
       "highlights": [
-        "Working as a systems QA Engineer in client operations and project delivery",
-        "Adept in Agile working methodologies. Received an ICAgile Certified Professional certification",
-        "Proficient in working in teams both domestically and internationally"
-      ],
-      "summary": "Accenture is a leading global professional services company that helps the world’s leading businesses, governments and other organisations build their digital core, optimise their operations, accelerate revenue growth and enhance citizen services—creating tangible value at speed and scale.",
-      "pinned": true
-    }
-  ],
-  "projects": [
-    {
-      "name": "LI.FI | AI-Driven Cross-Chain QA Infrastructure",
-      "entity": "LI.FI",
-      "description": "Leading quality assurance for LI.FI's cross-chain DeFi platform, combining scalable test automation with custom QA AI models to catch issues earlier in the software development lifecycle across 800+ integrated partners.",
-      "startDate": "2025-09-01",
-      "endDate": "",
-      "location": "Barcelona, Spain (Remote)",
-      "keywords": [
-        "TypeScript",
-        "Python",
-        "Playwright",
-        "API Testing",
-        "Cross-Chain",
-        "Smart Contracts",
-        "CI/CD",
-        "DeFi",
-        "Generative AI",
-        "MCP"
-      ],
-      "highlights": [
-        "Designed and implemented custom QA AI models to surface quality gaps earlier in the software development lifecycle",
-        "Built automated test suites covering cross-chain swap and bridge flows across multiple EVM and non-EVM networks",
-        "Established API testing coverage for LI.FI's unified routing and aggregation endpoints",
-        "Integrated test automation and AI quality checks into CI/CD pipelines to enforce release gates on every change",
-        "Partnered with protocol engineers to design regression suites for new chain integrations and partner onboarding"
-      ],
-      "pinned": true
-    },
-    {
-      "name": "Injective Protocol | Layer-1 DeFi Testing Infrastructure",
-      "entity": "Injective Labs",
-      "description": "Designed and implemented end-to-end test infrastructure for Injective’s layer-1 DeFi protocol, covering orderbook-based DEXs, governance, and cross-chain interactions.",
-      "startDate": "2024-09-01",
-      "endDate": "2025-09-30",
-      "location": "London, United Kingdom (Remote)",
-      "keywords": [
-        "Python",
-        "Go",
-        "Playwright",
-        "PyTest",
-        "Smart Contracts",
-        "IBC",
-        "Governance",
-        "CI/CD",
-        "Cosmos SDK"
-      ],
-      "highlights": [
-        "Built scalable test frameworks to validate smart contract functionality and transaction behavior across Injective’s protocol modules",
-        "Owned end-to-end testing for governance flows, staking logic, and cross-chain relaying (IBC)",
-        "Improved QA release confidence by integrating coverage metrics and dynamic validations into CI/CD pipelines",
-        "Used Go for CLI test execution, SDK-based test scripting, and transaction validation utilities"
-      ],
-      "pinned": true
-    },
-    {
-      "name": "Chainlink Tooling QA | Oracle and Web3 Infrastructure",
-      "entity": "Chainlink Labs",
-      "description": "Contributed to QA tooling initiatives to improve reliability and coverage for Chainlink’s oracle network infrastructure.",
-      "startDate": "2024-06-01",
-      "endDate": "2024-07-01",
-      "location": "London, United Kingdom (Remote)",
-      "keywords": [
-        "Go",
-        "QA Tooling",
-        "Oracles",
-        "Smart Contracts",
-        "Web3",
-        "Automation"
-      ],
-      "highlights": [
-        "Wrote automation tests and assisted in building reusable tooling in Go for oracle validation",
-        "Collaborated with engineers to expand test coverage and document edge cases for smart contract data feeds",
-        "Gained direct exposure to Chainlink’s oracle architecture and decentralized node interactions"
-      ],
-      "pinned": true
-    },
-    {
-      "name": "Government Client | Census Web Application",
-      "entity": "Slalom Build",
-      "description": "Quality Engineer tasked with ensuring the reliability of a critical nationwide census web application used by over 20 million users.",
-      "startDate": "2024-01-01",
-      "endDate": "2024-05-01",
-      "location": "Melbourne, Australia",
-      "keywords": [
-        "Selenium",
-        "Java",
-        "API Testing",
-        "Postman",
-        "React",
-        "AWS",
-        "JIRA"
-      ],
-      "highlights": [
-        "Lead Quality Engineer for the functional testing team ensuring that features were built to a high standard",
-        "Coached developers to be able to build reliably to handle high peak loads and prevent downtime",
-        "Developed robust test automation frameworks leveraging Selenium, guaranteeing smooth performance of the census form during critical user periods"
-      ],
-      "pinned": true
-    },
-    {
-      "name": "Financial Services Client | Engagement Application",
-      "entity": "Slalom Build",
-      "description": "Led the quality modernisation effort for a mobile application and front-end web application using a behaviour-driven framework.",
-      "startDate": "2023-01-01",
-      "endDate": "2023-12-01",
-      "location": "Melbourne, Australia",
-      "keywords": [
-        "Specflow",
-        "C#",
-        ".NET",
-        "API Testing",
-        "TypeScript",
-        "JavaScript",
-        "Postman",
-        "Playwright",
-        "Appium",
-        "React",
-        "GitLab",
-        "AWS",
-        "JIRA"
-      ],
-      "highlights": [
-        "Led a Quality Engineering team to maintain quality standards and hit all release deadlines",
-        "Built a custom shippable back-end API testing template for use in all the client's back-end repositories",
-        "Coached developers to be able to add their own tests and create a cohesive quality-driven team",
-        "Demoed new features to the wider client team in their company wide showcase calls"
-      ],
-      "pinned": true
-    },
-    {
-      "name": "Retail Client | Merchant Web Application",
-      "entity": "Slalom Build",
-      "description": "Led the quality modernisation effort for a front-end web application by utilising Playwright to overhaul the current test automation framework.",
-      "startDate": "2022-06-01",
-      "endDate": "2022-12-01",
-      "location": "Melbourne, Australia",
-      "keywords": [
-        "Python",
-        "Playwright",
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "GitLab",
-        "AWS",
-        "JIRA"
-      ],
-      "highlights": [
-        "Established and implemented best practices for the development and pipeline processes to ensure that the highest standards of quality were met throughout this and future projects",
-        "Utilised AWS Cloudwatch to set up monitoring and alerting for performance triggers"
-      ],
-      "pinned": true
-    },
-    {
-      "name": "Retail Client | Notification Service",
-      "entity": "Slalom Build",
-      "description": "Directed the quality strategy and implementation for a notification service modernisation project, overseeing the overhaul of the way emails and text messages are sent at large scale business entities.",
-      "startDate": "2022-03-01",
-      "endDate": "2022-06-01",
-      "location": "Melbourne, Australia",
-      "keywords": [
-        "Python",
-        "Gmail API",
-        "PyTest",
-        "Twilio",
-        "AWS",
-        "JIRA"
-      ],
-      "highlights": [
-        "Developed custom python scripts to programatically access a test gmail and twilio inboxes to validate the successful sending of email and text messages",
-        "Integrated the custom tests with the CI/CD pipelines to optimise test automation in the software development lifecycle"
-      ],
-      "pinned": true
-    },
-    {
-      "name": "Retail Client | Data Platform",
-      "entity": "Slalom Build",
-      "description": "Coordinated the architecture, design, and implementation of a data quality strategy for a modernised analytics platform and services on AWS Cloud in a cross-functional team. This enabled the agency to offer reliable analytics as a shared service to customers through the use of native and 3rd party components.",
-      "startDate": "2022-01-01",
-      "endDate": "2022-03-01",
-      "location": "Melbourne, Australia",
-      "keywords": [
-        "DBT",
-        "DBT Cloud",
-        "SQL",
-        "Snowflake",
-        "AWS",
-        "DBeaver",
-        "GitLab",
-        "JIRA"
-      ],
-      "highlights": [
-        "Solidified my understanding of best quality practices in data-driven projects",
-        "Implemented modern data quality checks in the CI/CD pipelines"
-      ],
-      "pinned": true
-    },
-    {
-      "name": "Oil & Gas Client | Site Owner Web Application",
-      "entity": "Slalom Build",
-      "description": "Led the development and implementation of a quality strategy for a consolidated front-end web application for physical site owners, managing testing, defect identification, and cross-functional collaboration for successful delivery.",
-      "startDate": "2021-08-01",
-      "endDate": "2021-12-01",
-      "location": "Melbourne, Australia",
-      "keywords": [
-        "Cypress",
-        "TypeScript",
-        "JavaScript",
-        "Azure",
-        "AWS",
-        "JIRA"
-      ],
-      "highlights": [],
-      "pinned": true
-    },
-    {
-      "name": "myWizardAiOps | Automated Ticketing Platform",
-      "entity": "Accenture",
-      "description": "Led a Quality Engineering team tasked with the creation and implementation of best Quality Engineering practices for an internal Automated Ticket resolution SaaS product which Accenture sells to clients.",
-      "startDate": "2019-08-01",
-      "endDate": "2021-08-01",
-      "location": "Melbourne, Australia",
-      "keywords": [
-        "Cypress",
-        "TypeScript",
-        "JavaScript",
-        "AWS",
-        "JIRA"
-      ],
-      "highlights": [],
-      "pinned": true
-    },
-    {
-      "name": "Government Client | Systems Tester",
-      "entity": "Accenture",
-      "description": "Systems tester involved in managing release processes and working in an agile environment. Tasked with manual testing and creating test plans and test documentation to ensure government standards and release deadlines are met.",
-      "startDate": "2019-03-01",
-      "endDate": "2019-08-01",
-      "location": "Melbourne, Australia",
-      "keywords": [
-        "Manual Testing",
-        "Test Plans",
-        "Documentation",
-        "Test Cases",
-        "Agile",
-        "JIRA"
-      ],
-      "highlights": [],
-      "pinned": true
-    },
-    {
-      "name": "Summit Participant",
-      "entity": "Engineers Without Borders Australia",
-      "description": "Undertook a humanitarian engineering trip to Borneo to further my human-centred design skills and cultural awareness.",
-      "startDate": "2018-06-01",
-      "endDate": "2018-07-01",
-      "location": "Kuching, Malaysia",
-      "keywords": [
-        "Volunteering",
-        "Thesis",
-        "Human-Centred Design"
-      ],
-      "highlights": [
-        "Conducted as part of my honours thesis titled “Optimisation of off-grid solar photovoltaic systems in developing areas”"
+        "Led a quality engineering team that introduced testing best practices for an automated ticket resolution SaaS product sold to clients, using Cypress and TypeScript",
+        "Carried out system testing for a government client and helped manage releases, writing the test plans and documentation needed to meet government standards"
       ],
       "pinned": true
     }
@@ -500,44 +240,27 @@
       "studyType": "Bachelor of Engineering (Honours)",
       "startDate": "2015-02-01",
       "endDate": "2018-11-01",
-      "gpa": "6.3/7.0"
-    },
-    {
-      "institution": "The University of Wisconsin-Madison",
-      "area": "Engineering Exchange Program",
-      "location": "Madison, WI, United States",
-      "studyType": "Study Abroad",
-      "startDate": "2017-08-01",
-      "endDate": "2017-12-01"
+      "gpa": "6.3/7.0",
+      "summary": "Exchange semester at the University of Wisconsin-Madison (2017). Awarded a New Colombo Plan Scholarship."
     }
   ],
   "awards": [
     {
-      "title": "Certified Solutions Architect – Associate",
-      "awarder": "AWS"
+      "title": "AWS Certified Solutions Architect – Associate"
     },
     {
-      "title": "Certified Cloud Practitioner",
-      "awarder": "AWS"
+      "title": "AWS Certified Cloud Practitioner"
     },
     {
-      "title": "Certified Professional Certification",
-      "awarder": "ICAgile"
+      "title": "ICAgile Certified Professional"
     },
     {
-      "title": "2 x Slalom Build Team Mogul",
-      "awarder": "Slalom Build",
-      "summary": "Awarded to members of the best performing Slalom Build team over the quarter"
+      "title": "Runner-up, LI.FI AI Vibe-A-Thon (32 teams)",
+      "summary": "Co-built an AI support agent to help partners troubleshoot cross-chain transactions faster"
     },
     {
-      "title": "New Colombo Plan Scholarship",
-      "awarder": "The Australian National University",
-      "summary": "Due to my high academic standing, I have received a New Colombo Plan Scholarship valued at $3,000 from the Australian National University"
-    },
-    {
-      "title": "Honours Thesis",
-      "awarder": "The Australian National University",
-      "summary": "Completed an honours thesis titled “Optimisation of off-grid solar photovoltaic systems in developing areas”"
+      "title": "Slalom Build Team Mogul (twice)",
+      "summary": "Awarded to the best-performing team of the quarter"
     }
   ],
   "languages": [
@@ -555,6 +278,6 @@
   "meta": {
     "canonical": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/resume.json",
     "version": "v1.0.0",
-    "lastModified": "2026-06-30T12:00:00"
+    "lastModified": "2026-12-31T12:00:00"
   }
 }

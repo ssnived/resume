@@ -5,13 +5,13 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-	<title>Nived Subbarayan · QA Software Engineer | LI.FI</title>
-  <meta name="description" content="QA Software Engineer with 7+ years of experience in Web2 and Web3 enterprises and startups, with a focus on high-quality release assurance, CI/CD pipeline deployment, and scalable test automation frameworks. Demonstrated success in remote-first and hybrid environments at international consultancies (Slalom, Accenture) and Web3 companies (LI.FI, Injective Labs, Chainlink Labs). Proficient across the full Quality Engineering stack, including framework development and tools such as Python, TypeScript, Playwright, PyTest, Docker, CI/CD, and infrastructure validation. Experienced building custom QA AI models and applying LLM tooling to catch quality issues earlier in the software development lifecycle. Open to remote-first, hybrid, and relocation-friendly opportunities.">
+	<title>Nived Subbarayan · QA Chapter Lead</title>
+  <meta name="description" content="QA Chapter Lead at LI.FI with 7+ years in quality assurance. Led and worked with teams at Chainlink, Injective, Slalom Build and Accenture, spanning Web3, finance, retail and government. Sets QA strategy, standards and release gates with engineering and product leaders, coaches engineers, and stays hands-on with AI agents and test automation. Currently scaling AI-assisted QA across teams. Open to remote or hybrid roles and relocation.">
 
   <meta property="og:image" content="https://github.com/ssnived/resume/blob/master/Nived_Subbarayan_Photo.jpg?raw&#x3D;true">
-  <meta property="og:description" content="QA Software Engineer with 7+ years of experience in Web2 and Web3 enterprises and startups, with a focus on high-quality release assurance, CI/CD pipeline deployment, and scalable test automation frameworks. Demonstrated success in remote-first and hybrid environments at international consultancies (Slalom, Accenture) and Web3 companies (LI.FI, Injective Labs, Chainlink Labs). Proficient across the full Quality Engineering stack, including framework development and tools such as Python, TypeScript, Playwright, PyTest, Docker, CI/CD, and infrastructure validation. Experienced building custom QA AI models and applying LLM tooling to catch quality issues earlier in the software development lifecycle. Open to remote-first, hybrid, and relocation-friendly opportunities.">
-  <meta property="og:title" content="Nived Subbarayan · QA Software Engineer | LI.FI">
-  <meta name="twitter:title" content="Nived Subbarayan · QA Software Engineer | LI.FI">
+  <meta property="og:description" content="QA Chapter Lead at LI.FI with 7+ years in quality assurance. Led and worked with teams at Chainlink, Injective, Slalom Build and Accenture, spanning Web3, finance, retail and government. Sets QA strategy, standards and release gates with engineering and product leaders, coaches engineers, and stays hands-on with AI agents and test automation. Currently scaling AI-assisted QA across teams. Open to remote or hybrid roles and relocation.">
+  <meta property="og:title" content="Nived Subbarayan · QA Chapter Lead">
+  <meta name="twitter:title" content="Nived Subbarayan · QA Chapter Lead">
   <link rel="icon" href="https://github.com/ssnived/resume/blob/master/Nived_Subbarayan_Photo.jpg?raw&#x3D;true" type="image/x-icon">
 
   <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.12/css/all.css" integrity="sha384-G0fIWCsCzJIMAVNQPfjH08cyYaUtMwjJwqiRKxxE/rx96Uroj1BtIQ6MLJuheaO9" crossorigin="anonymous">
@@ -307,6 +307,10 @@ section .location {
   position: relative;
 }
 
+.item-count {
+  display: none;
+}
+
 .fa {
   margin-right: 0.25em;
 }
@@ -372,6 +376,10 @@ section .location {
 .organization::before,
 .awarder::before {
   content: "at ";
+}
+
+.studyType + .area::before {
+  content: "in ";
 }
 
 .company,
@@ -528,6 +536,13 @@ section .location {
 
 #skills .item .keywords {
   width: 12em;
+}
+
+/* The first two skill groups stand out */
+#skills .item:nth-child(-n + 2) .keywords li {
+  font-weight: 600;
+  color: #fff;
+  background-color: #3e6d8e;
 }
 
 /* Skill chart */
@@ -705,9 +720,6 @@ section .location {
     margin: 1cm 1.4cm;
     size: 21cm 29.7cm;
   }
-  .item-count {
-    display: none;
-  }
   .company::before,
   .institution::before,
   .organization::before,
@@ -802,8 +814,135 @@ section .location {
     display: block;
     opacity: 1 !important;
   }
-  .fa-map-marker-alt:before {
-    padding-left: 0.1em;
+  /* Icons drawn as images: resume parsers read icon-font characters as unknown
+     text. Shapes: Font Awesome Free 5.15.4, CC BY 4.0. */
+  .fa-envelope::before,
+  .fa-mobile-alt::before,
+  .fa-map-marker-alt::before,
+  .fa-linkedin::before,
+  .fa-github::before {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.125em;
+    content: "";
+    background: center / contain no-repeat;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .fa-envelope::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath fill='%2340484f' d='M464 64H48C21.49 64 0 85.49 0 112v288c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm0 48v40.805c-22.422 18.259-58.168 46.651-134.587 106.49-16.841 13.247-50.201 45.072-73.413 44.701-23.208.375-56.579-31.459-73.413-44.701C106.18 199.465 70.425 171.067 48 152.805V112h416zM48 400V214.398c22.914 18.251 55.409 43.862 104.938 82.646 21.857 17.205 60.134 55.186 103.062 54.955 42.717.231 80.509-37.199 103.053-54.947 49.528-38.783 82.032-64.401 104.947-82.653V400H48z'/%3E%3C/svg%3E");
+  }
+  .fa-mobile-alt::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 512'%3E%3Cpath fill='%2340484f' d='M272 0H48C21.5 0 0 21.5 0 48v416c0 26.5 21.5 48 48 48h224c26.5 0 48-21.5 48-48V48c0-26.5-21.5-48-48-48zM160 480c-17.7 0-32-14.3-32-32s14.3-32 32-32 32 14.3 32 32-14.3 32-32 32zm112-108c0 6.6-5.4 12-12 12H60c-6.6 0-12-5.4-12-12V60c0-6.6 5.4-12 12-12h200c6.6 0 12 5.4 12 12v312z'/%3E%3C/svg%3E");
+  }
+  .fa-map-marker-alt::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath fill='%23606d76' d='M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z'/%3E%3C/svg%3E");
+  }
+  .fa-linkedin::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath fill='%23007bb6' d='M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z'/%3E%3C/svg%3E");
+  }
+  .fa-github::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 496 512'%3E%3Cpath fill='%23171515' d='M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z'/%3E%3C/svg%3E");
+  }
+
+  /* Compact layout: fits two A4 pages */
+  #header h1.name {
+    font-size: 2.4rem;
+  }
+  #header .image {
+    width: 8.2em;
+  }
+  .main-summary {
+    margin-top: 0.6rem;
+  }
+
+  /* Flex, not floats or positioning, so the PDF keeps its text in reading
+     order. Resume parsers read that order to match dates to jobs. */
+  .section > header {
+    position: static;
+    display: flex;
+    align-items: center;
+  }
+  .section > header::after {
+    position: static;
+    flex: 1;
+    width: auto;
+  }
+  .section > section > section > header {
+    display: flex;
+    align-items: baseline;
+  }
+  .company,
+  .institution {
+    margin-left: 0.3em;
+  }
+  .area {
+    margin-left: 0.3em;
+  }
+  .section header .date {
+    margin-left: auto;
+    padding: 0;
+    font-weight: 600;
+    color: #40484f;
+  }
+
+  /* Keep each job, and each bullet, on one page */
+  .work-item,
+  .education-item,
+  .highlights > li {
+    break-inside: avoid;
+  }
+  .highlights > li > p {
+    margin-bottom: 0.25em;
+  }
+
+  /* One line per skill group */
+  #skills {
+    display: block;
+  }
+  #skills .item {
+    display: flex;
+    align-items: baseline;
+    width: auto;
+    margin-bottom: 0.2em;
+  }
+  #skills .item .name {
+    flex: 0 0 9.6em;
+    font-size: 1rem;
+  }
+  #skills .item .keywords {
+    width: auto;
+    margin: 0;
+  }
+  #skills .keywords li {
+    font-size: 0.95rem;
+    line-height: 1.3;
+    color: inherit;
+  }
+  #skills .item:nth-child(-n + 2) .keywords li {
+    color: #2c5777;
+    background-color: transparent;
+  }
+
+  .award-item {
+    margin-bottom: 0.2em !important;
+  }
+
+  #languages .display {
+    display: flex;
+    align-items: baseline;
+    margin-right: 2em;
+  }
+  #languages .language {
+    font-size: 1rem;
+    margin-right: 0.4em;
+  }
+  #languages .item {
+    width: auto;
+  }
+  .level {
+    margin-bottom: 0;
   }
 }
 
@@ -817,7 +956,7 @@ section .location {
     	<img class="image" src="https://github.com/ssnived/resume/blob/master/Nived_Subbarayan_Photo.jpg?raw&#x3D;true" alt="Nived Subbarayan" />
     	<div class="middle">
     		<h1 class="name">Nived Subbarayan</h1>
-    		<h2 class="label">QA Software Engineer | LI.FI</h2>
+    		<h2 class="label">QA Chapter Lead</h2>
     	</div>
     
     	<span class="location">
@@ -832,7 +971,7 @@ section .location {
     		</div>
     		<div class="phone">
     			<span class="fas fa-mobile-alt"></span>
-    			<a href="tel:447438761405">+447438761405</a>
+    			<a href="tel:+447438761405">+447438761405</a>
     		</div>
     	</div>
     
@@ -841,7 +980,7 @@ section .location {
     			<div class="username">
     				<span class="fab fa-linkedin linkedin social"></span>
     				<span class="url">
-    					<a target="_blank" href="https://www.linkedin.com/in/nived-subbarayan/">Nived Subbarayan</a>
+    					<a target="_blank" href="https://www.linkedin.com/in/nived-subbarayan/">linkedin.com/in/nived-subbarayan</a>
     				</span>
     			</div>
     		</div>
@@ -849,7 +988,7 @@ section .location {
     			<div class="username">
     				<span class="fab fa-github github social"></span>
     				<span class="url">
-    					<a target="_blank" href="https://github.com/ssnived">Nived Subbarayan</a>
+    					<a target="_blank" href="https://github.com/ssnived">github.com/ssnived</a>
     				</span>
     			</div>
     		</div>
@@ -858,7 +997,7 @@ section .location {
     
     <section class="section">
     	<section class="main-summary">
-    		<div><p>QA Software Engineer with 7+ years of experience in Web2 and Web3 enterprises and startups, with a focus on high-quality release assurance, CI/CD pipeline deployment, and scalable test automation frameworks. Demonstrated success in remote-first and hybrid environments at international consultancies (Slalom, Accenture) and Web3 companies (LI.FI, Injective Labs, Chainlink Labs). Proficient across the full Quality Engineering stack, including framework development and tools such as Python, TypeScript, Playwright, PyTest, Docker, CI/CD, and infrastructure validation. Experienced building custom QA AI models and applying LLM tooling to catch quality issues earlier in the software development lifecycle. Open to remote-first, hybrid, and relocation-friendly opportunities.</p></div>
+    		<div><p>QA Chapter Lead at <strong>LI.FI</strong> with 7+ years in quality assurance. Led and worked with teams at <strong>Chainlink</strong>, <strong>Injective</strong>, Slalom Build and Accenture, spanning Web3, finance, retail and government. Sets QA strategy, standards and release gates with engineering and product leaders, coaches engineers, and stays hands-on with AI agents and test automation. Currently scaling AI-assisted QA across teams. Open to remote or hybrid roles and relocation.</p></div>
     	</section>
     </section>
     
@@ -869,56 +1008,78 @@ section .location {
     	<section id="skills">
     		<div class="item">
     			<h3 class="name">
-    				Languages
+    				AI
     			</h3>
-    			 
-    			<div class="level master">
-    				<em>Master</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords">
-    				<li>Python</li>
-    				<li>TypeScript</li>
-    				<li>JavaScript</li>
-    				<li>C#</li>
-    				<li>Java</li>
-    				<li>SQL</li>
+    			 			<ul class="keywords">
+    				<li>Claude Code</li>
+    				<li>Codex</li>
+    				<li>Cursor</li>
+    				<li>GitHub Copilot</li>
+    				<li>T3 Code</li>
+    				<li>Oh My Pi (OMP)</li>
+    				<li>MCP</li>
+    				<li>AI Agents</li>
+    				<li>Claude Agent SDK</li>
+    				<li>Claude API</li>
+    				<li>Agentic Workflows</li>
+    				<li>Prompt Engineering</li>
+    				<li>LLM Evaluation</li>
     			</ul>
     		</div>
     		<div class="item">
     			<h3 class="name">
-    				Automation
+    				Web3 Testing
     			</h3>
-    			 
-    			<div class="level master">
-    				<em>Master</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords">
+    			 			<ul class="keywords">
+    				<li>Local Chain Testing</li>
+    				<li>Anvil</li>
+    				<li>Surfpool</li>
+    				<li>Foundry</li>
+    				<li>Hardhat</li>
+    				<li>Ethers.js</li>
+    				<li>Smart Contracts</li>
+    				<li>Solidity</li>
+    				<li>EVM</li>
+    				<li>Solana</li>
+    				<li>DeFi</li>
+    			</ul>
+    		</div>
+    		<div class="item">
+    			<h3 class="name">
+    				Leadership
+    			</h3>
+    			 			<ul class="keywords">
+    				<li>People Management</li>
+    				<li>QA Strategy</li>
+    				<li>Coaching</li>
+    				<li>Technical Mentoring</li>
+    				<li>Stakeholder Management</li>
+    				<li>Agile Coaching</li>
+    				<li>Executive Presentations</li>
+    			</ul>
+    		</div>
+    		<div class="item">
+    			<h3 class="name">
+    				Test Automation
+    			</h3>
+    			 			<ul class="keywords">
     				<li>Playwright</li>
     				<li>Cypress</li>
+    				<li>Selenium</li>
     				<li>Appium</li>
-    				<li>SpecFlow</li>
-    				<li>Postman</li>
     				<li>PyTest</li>
-    				<li>Docker</li>
-    				<li>GitHub Actions</li>
-    				<li>CI/CD</li>
+    				<li>Postman</li>
+    				<li>SpecFlow</li>
     			</ul>
     		</div>
     		<div class="item">
     			<h3 class="name">
-    				Testing Methodologies
+    				Testing Approach
     			</h3>
-    			 
-    			<div class="level master">
-    				<em>Master</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords">
+    			 			<ul class="keywords">
+    				<li>Shift-Left Testing</li>
     				<li>BDD</li>
     				<li>TDD</li>
-    				<li>Shift-Left Testing</li>
     				<li>E2E Testing</li>
     				<li>API Testing</li>
     				<li>Regression Testing</li>
@@ -928,111 +1089,50 @@ section .location {
     		</div>
     		<div class="item">
     			<h3 class="name">
-    				AI &amp; Generative LLM
+    				CI/CD and Tools
     			</h3>
-    			 
-    			<div class="level master">
-    				<em>Master</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords">
-    				<li>Generative AI</li>
-    				<li>AI-Assisted Test Automation</li>
-    				<li>Prompt Engineering</li>
-    				<li>LLM Evaluation</li>
-    				<li>GitHub Copilot</li>
-    				<li>Cursor AI</li>
-    				<li>Claude API</li>
-    				<li>MCP</li>
-    			</ul>
-    		</div>
-    		<div class="item">
-    			<h3 class="name">
-    				Services
-    			</h3>
-    			 
-    			<div class="level master">
-    				<em>Master</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords">
+    			 			<ul class="keywords">
+    				<li>GitHub Actions</li>
+    				<li>GitLab</li>
+    				<li>Docker</li>
     				<li>AWS</li>
     				<li>Azure</li>
-    				<li>GitHub</li>
-    				<li>GitLab</li>
-    				<li>Bitbucket</li>
-    				<li>Jira</li>
     				<li>Grafana</li>
-    				<li>AWS CloudWatch</li>
-    				<li>Twilio</li>
+    				<li>Jira</li>
     			</ul>
     		</div>
     		<div class="item">
     			<h3 class="name">
-    				Leadership
+    				Data
     			</h3>
-    			 
-    			<div class="level master">
-    				<em>Master</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords">
-    				<li>Team Leadership</li>
-    				<li>Technical Mentoring</li>
-    				<li>Stakeholder Management</li>
-    				<li>Agile Coaching</li>
-    				<li>Technical Communication</li>
-    				<li>Executive Presentations</li>
-    			</ul>
-    		</div>
-    		<div class="item">
-    			<h3 class="name">
-    				Databases
-    			</h3>
-    			 
-    			<div class="level intermediate">
-    				<em>Intermediate</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords">
+    			 			<ul class="keywords">
     				<li>PostgreSQL</li>
-    				<li>MySql</li>
+    				<li>MySQL</li>
     				<li>MongoDB</li>
     				<li>Redis</li>
-    				<li>DBT</li>
-    				<li>DBT Cloud</li>
     				<li>Snowflake</li>
-    				<li>DBeaver</li>
+    				<li>dbt</li>
     			</ul>
     		</div>
     		<div class="item">
     			<h3 class="name">
-    				Web3
+    				Programming
     			</h3>
-    			 
-    			<div class="level master">
-    				<em>Master</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords">
-    				<li>Hardhat</li>
-    				<li>Foundry</li>
-    				<li>Solidity</li>
-    				<li>Smart Contracts</li>
-    				<li>EVM</li>
-    				<li>DeFi</li>
-    				<li>Ethers.js</li>
-    				<li>Solana</li>
-    				<li>Tron</li>
+    			 			<ul class="keywords">
+    				<li>TypeScript</li>
+    				<li>Python</li>
+    				<li>JavaScript</li>
+    				<li>Java</li>
+    				<li>C#</li>
     				<li>Go</li>
-    				<li>Rust</li>
+    				<li>SQL</li>
     			</ul>
     		</div>
     	</section>
     </section>
     <section class="section">
     	<header>
-    		<h2 class='section-title'>Work Experience <span class="item-count">(5)</span></h2>
+    		<h2 class='section-title'>Work Experience <span class="item-count">(6)</span></h2>
     	</header>
     
     	<section id="work">
@@ -1042,10 +1142,10 @@ section .location {
     			<label for="work-item-0"></label>
     
     			<header class="clear">
-    				<div class="position">QA Engineer</div>
+    				<div class="position">QA Chapter Lead</div>
     				<div class="company">LI.FI</div>
     				<div class="date">
-    					<span class="startDate">Sep 2025</span>
+    					<span class="startDate">Jun 2026</span>
     					<span class="endDate">- Current</span>
     				</div>
     			</header>
@@ -1055,20 +1155,48 @@ section .location {
     				<span class="city">Barcelona, Spain (Remote)</span>
     			</span>
      			<div class="item" id="work-item">
-    				<div class="summary"><p>LI.FI is a leading cross-chain bridging aggregator and DeFi infrastructure provider, offering a unified API for swaps, bridging, and any on-chain action. Integrated by major wallets and protocols including Robinhood Wallet, MetaMask, and Phantom.</p></div>
+    				<div class="summary"><p>Cross-chain swap and bridge infrastructure, used by Robinhood Wallet, MetaMask, Phantom and Binance.</p></div>
     				<ul class="highlights">
-    					<li><p>Built custom QA AI models to catch quality issues earlier in the software development lifecycle</p></li>
-    					<li><p>Own automated test frameworks for LI.FI's cross-chain bridging and swapping infrastructure, supporting reliable flows across 800+ integrated partners</p></li>
-    					<li><p>Lead end-to-end and integration testing across APIs, smart contract interactions, and multi-chain transaction paths</p></li>
-    					<li><p>Partner with engineering and product teams to define acceptance criteria, strengthen release gates, and improve defect traceability</p></li>
-    					<li><p>Drive QA strategy through CI/CD integration, coverage expansion, and AI-assisted quality workflows using Claude API, Cursor, and MCP</p></li>
+    					<li><p>Manage and coach the QA chapter, running 1:1s and mentoring QA engineers on career growth, test strategy and AI-assisted testing</p></li>
+    					<li><p>Drive QA vision, standards and roadmap with engineering and product leaders, aligning priorities across squads</p></li>
+    					<li><p>Direct the team building AI agents on the Claude Agent SDK and MCP that turn tickets into test plans, generate Playwright and Postman tests, run exploratory browser tests and trace defects to root cause</p></li>
+    					<li><p>Test swap and bridge transactions on local chains, using Anvil for EVM and Surfpool for Solana</p></li>
+    					<li><p>Scaled AI review of pull requests across backend, smart contract, frontend and partner-facing teams, checking them against each ticket's acceptance criteria</p></li>
+    					<li><p>Built a readiness gate that tests new blockchains before they are enabled and catches unsupported routes</p></li>
+    					<li><p>Led daily monitoring of swap routes and an AI triage agent that replays failed transactions and sends its findings and evidence to the owning team</p></li>
+    					<li><p>Set guardrails for AI agents in CI, including least-privilege access, approval gates and evidence redaction</p></li>
     				</ul>
     			</div>
     		</section>
     		<section class="work-item">
     
-    			<input id="work-item-1" type="checkbox" class="toggle-item" checked="checked" />
-    			<label for="work-item-1"></label>
+    
+    			<header class="clear">
+    				<div class="position">QA Engineer</div>
+    				<div class="company">LI.FI</div>
+    				<div class="date">
+    					<span class="startDate">Sep 2025</span>
+    					<span class="endDate">- Jun 2026</span>
+    				</div>
+    			</header>
+    
+    			<span class="location">
+    				<span class="fas fa-map-marker-alt"></span>
+    				<span class="city">Barcelona, Spain (Remote)</span>
+    			</span>
+     			<div class="item" id="work-item">
+    				<ul class="highlights">
+    					<li><p>Owned the automated test frameworks for cross-chain swaps and bridging on EVM and non-EVM networks, supporting 800+ partners</p></li>
+    					<li><p>Led end-to-end, API and smart contract testing, and designed regression suites for new chain integrations and partner onboarding</p></li>
+    					<li><p>Defined acceptance criteria and strengthened release gates with engineering and product, adding automated tests and AI quality checks to CI/CD</p></li>
+    					<li><p>Built AI-assisted QA workflows with the Claude API, Cursor and MCP to catch issues earlier in development</p></li>
+    				</ul>
+    			</div>
+    		</section>
+    		<section class="work-item">
+    
+    			<input id="work-item-2" type="checkbox" class="toggle-item" checked="checked" />
+    			<label for="work-item-2"></label>
     
     			<header class="clear">
     				<div class="position">QA Software Engineer</div>
@@ -1084,20 +1212,18 @@ section .location {
     				<span class="city">London, United Kingdom (Remote)</span>
     			</span>
      			<div class="item" id="work-item">
-    				<div class="summary"><p>Injective Labs is the core contributor to the Injective blockchain, a highly-performant layer-1 protocol built for decentralized finance. It enables advanced trading capabilities such as orderbook-based DEXs, perpetual futures, and cross-chain interoperability through smart contract infrastructure.</p></div>
+    				<div class="summary"><p>The company behind Injective, a layer-1 blockchain built for decentralised finance.</p></div>
     				<ul class="highlights">
-    					<li><p>Designing, implementing, and maintaining robust automated test frameworks for Injective's core layer-1 blockchain and DeFi protocols</p></li>
-    					<li><p>Conducting end-to-end testing for smart contract functionality, governance modules, cross-chain interactions, and transaction flows</p></li>
-    					<li><p>Writing and executing Python-based test suites to validate protocol behavior across multiple network environments</p></li>
-    					<li><p>Collaborating closely with engineering and product teams to identify bugs, improve developer workflows, and ensure release quality</p></li>
-    					<li><p>Driving improvements in QA strategy, including test coverage metrics, CI/CD pipeline integration, and error traceability</p></li>
+    					<li><p>Designed, built and maintained automated test frameworks for the core blockchain and its DeFi protocols in Python (PyTest) and Go</p></li>
+    					<li><p>Owned end-to-end testing of smart contracts, governance, staking and cross-chain (IBC) transactions across multiple network environments</p></li>
+    					<li><p>Improved release confidence by adding coverage metrics and validation checks to CI/CD pipelines</p></li>
     				</ul>
     			</div>
     		</section>
     		<section class="work-item">
     
-    			<input id="work-item-2" type="checkbox" class="toggle-item" checked="checked" />
-    			<label for="work-item-2"></label>
+    			<input id="work-item-3" type="checkbox" class="toggle-item" checked="checked" />
+    			<label for="work-item-3"></label>
     
     			<header class="clear">
     				<div class="position">QA Software Engineer</div>
@@ -1113,18 +1239,16 @@ section .location {
     				<span class="city">London, United Kingdom (Remote)</span>
     			</span>
      			<div class="item" id="work-item">
-    				<div class="summary"><p>Chainlink Labs is the leading provider of secure and reliable Web3 services that have enabled trillions of dollars in transaction value across DeFi, insurance, gaming, NFTs, and other major industries. Chainlink Web3 services enhance smart contracts by connecting them to real-world data sources and off-chain computation across any blockchain and provide global enterprises with a universal gateway to all blockchains. Chainlink Labs is dedicated to the development and integration of Chainlink as the industry-standard Web3 services platform connecting the world to blockchains.</p></div>
+    				<div class="summary"><p>Oracle network that connects smart contracts to real-world data.</p></div>
     				<ul class="highlights">
-    					<li><p>Hired as a QA Software Engineer to help ensure reliability of the products being developed, automate tests and assist in building out test tooling in Go</p></li>
-    					<li><p>Engaged in meaningful discussions and built a network within the Web3 community, connecting with key professionals in the industry</p></li>
-    					<li><p>Acquired a solid understanding of Web3 networks and the functionalities and use cases of Oracles</p></li>
+    					<li><p>Developed automated tests for Chainlink's oracle infrastructure, verifying the reliability of products in development</p></li>
+    					<li><p>Built reusable Go tooling for oracle validation, strengthening test coverage across the network</p></li>
+    					<li><p>Expanded testing of smart contract data feeds with the engineering team, finding and documenting edge cases</p></li>
     				</ul>
     			</div>
     		</section>
     		<section class="work-item">
     
-    			<input id="work-item-3" type="checkbox" class="toggle-item" checked="checked" />
-    			<label for="work-item-3"></label>
     
     			<header class="clear">
     				<div class="position">Quality Engineering Architect</div>
@@ -1140,18 +1264,17 @@ section .location {
     				<span class="city">Melbourne, Australia</span>
     			</span>
      			<div class="item" id="work-item">
-    				<div class="summary"><p>Slalom is a modern consulting firm focused on strategy, technology, and business transformation. Slalom redefines what's possible and create what's next.</p></div>
     				<ul class="highlights">
-    					<li><p>Lead Quality Engineer involved in architecting and implementing 'shift left' modern quality solutions in multiple projects spanning from web applications, mobile applications, database modernisations and infrastructure modernisations</p></li>
-    					<li><p>Proficient in working in cross functional teams and coaching Software, Data, Platform and other Quality Engineers on best quality practices throughout the whole software development lifecycle</p></li>
-    					<li><p>Demonstrated exceptional leadership and architectural skills which led to a role promotion from Senior Quality Engineer to Quality Engineering Architect</p></li>
+    					<li><p>Promoted from Senior Quality Engineer to Quality Engineering Architect for leadership and architecture skills</p></li>
+    					<li><p>Led functional testing for a nationwide government census application used by over 20 million people, building its Selenium automation and coaching developers to prepare for peak load</p></li>
+    					<li><p>Led a quality engineering team testing a financial services client's mobile and web apps with SpecFlow and Appium, hitting every release deadline in 2023 and building an API test template for all of its backend repositories</p></li>
+    					<li><p>Directed quality strategy for retail and energy clients across web applications, a notification service, and a Snowflake and dbt data platform</p></li>
+    					<li><p>Coached software, data, platform and quality engineers on shift-left testing and quality practices</p></li>
     				</ul>
     			</div>
     		</section>
     		<section class="work-item">
     
-    			<input id="work-item-4" type="checkbox" class="toggle-item" checked="checked" />
-    			<label for="work-item-4"></label>
     
     			<header class="clear">
     				<div class="position">Quality Engineering Consultant</div>
@@ -1167,11 +1290,9 @@ section .location {
     				<span class="city">Melbourne, Australia</span>
     			</span>
      			<div class="item" id="work-item">
-    				<div class="summary"><p>Accenture is a leading global professional services company that helps the world’s leading businesses, governments and other organisations build their digital core, optimise their operations, accelerate revenue growth and enhance citizen services—creating tangible value at speed and scale.</p></div>
     				<ul class="highlights">
-    					<li><p>Working as a systems QA Engineer in client operations and project delivery</p></li>
-    					<li><p>Adept in Agile working methodologies. Received an ICAgile Certified Professional certification</p></li>
-    					<li><p>Proficient in working in teams both domestically and internationally</p></li>
+    					<li><p>Led a quality engineering team that introduced testing best practices for an automated ticket resolution SaaS product sold to clients, using Cypress and TypeScript</p></li>
+    					<li><p>Carried out system testing for a government client and helped manage releases, writing the test plans and documentation needed to meet government standards</p></li>
     				</ul>
     			</div>
     		</section>
@@ -1179,437 +1300,13 @@ section .location {
     </section>
     <section class="section">
       <header>
-        <h2 class='section-title'>Projects <span class="item-count">(12)</span></h2>
-      </header>
-      <section id="projects">
-        <section class="project-item">
-          <input id="project-item-0" type="checkbox" class="toggle-item" checked="checked" />
-          <label for="project-item-0"></label>
-    
-          <header class="clear">
-            <div class="position">LI.FI | AI-Driven Cross-Chain QA Infrastructure</div>
-            <div class="company">LI.FI</div>
-            <div class="date">
-              <span class="startDate">Sep 2025</span>
-              <span class="endDate">- Current</span>
-            </div>
-          </header>
-          
-          <span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Barcelona, Spain (Remote)</span>
-    			</span>
-          
-          <ul class="keywords">
-            <li>TypeScript</li>
-            <li>Python</li>
-            <li>Playwright</li>
-            <li>API Testing</li>
-            <li>Cross-Chain</li>
-            <li>Smart Contracts</li>
-            <li>CI/CD</li>
-            <li>DeFi</li>
-            <li>Generative AI</li>
-            <li>MCP</li>
-          </ul>
-          <div class="item">
-            <div class="summary"><p>Leading quality assurance for LI.FI's cross-chain DeFi platform, combining scalable test automation with custom QA AI models to catch issues earlier in the software development lifecycle across 800+ integrated partners.</p></div>
-            <ul class="highlights">
-              <li><p>Designed and implemented custom QA AI models to surface quality gaps earlier in the software development lifecycle</p></li>
-              <li><p>Built automated test suites covering cross-chain swap and bridge flows across multiple EVM and non-EVM networks</p></li>
-              <li><p>Established API testing coverage for LI.FI's unified routing and aggregation endpoints</p></li>
-              <li><p>Integrated test automation and AI quality checks into CI/CD pipelines to enforce release gates on every change</p></li>
-              <li><p>Partnered with protocol engineers to design regression suites for new chain integrations and partner onboarding</p></li>
-            </ul>
-          </div>
-        </section>
-        <section class="project-item">
-          <input id="project-item-1" type="checkbox" class="toggle-item" checked="checked" />
-          <label for="project-item-1"></label>
-    
-          <header class="clear">
-            <div class="position">Injective Protocol | Layer-1 DeFi Testing Infrastructure</div>
-            <div class="company">Injective Labs</div>
-            <div class="date">
-              <span class="startDate">Sep 2024</span>
-              <span class="endDate">- Sep 2025</span>
-            </div>
-          </header>
-          
-          <span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">London, United Kingdom (Remote)</span>
-    			</span>
-          
-          <ul class="keywords">
-            <li>Python</li>
-            <li>Go</li>
-            <li>Playwright</li>
-            <li>PyTest</li>
-            <li>Smart Contracts</li>
-            <li>IBC</li>
-            <li>Governance</li>
-            <li>CI/CD</li>
-            <li>Cosmos SDK</li>
-          </ul>
-          <div class="item">
-            <div class="summary"><p>Designed and implemented end-to-end test infrastructure for Injective’s layer-1 DeFi protocol, covering orderbook-based DEXs, governance, and cross-chain interactions.</p></div>
-            <ul class="highlights">
-              <li><p>Built scalable test frameworks to validate smart contract functionality and transaction behavior across Injective’s protocol modules</p></li>
-              <li><p>Owned end-to-end testing for governance flows, staking logic, and cross-chain relaying (IBC)</p></li>
-              <li><p>Improved QA release confidence by integrating coverage metrics and dynamic validations into CI/CD pipelines</p></li>
-              <li><p>Used Go for CLI test execution, SDK-based test scripting, and transaction validation utilities</p></li>
-            </ul>
-          </div>
-        </section>
-        <section class="project-item">
-          <input id="project-item-2" type="checkbox" class="toggle-item" checked="checked" />
-          <label for="project-item-2"></label>
-    
-          <header class="clear">
-            <div class="position">Chainlink Tooling QA | Oracle and Web3 Infrastructure</div>
-            <div class="company">Chainlink Labs</div>
-            <div class="date">
-              <span class="startDate">Jun 2024</span>
-              <span class="endDate">- Jul 2024</span>
-            </div>
-          </header>
-          
-          <span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">London, United Kingdom (Remote)</span>
-    			</span>
-          
-          <ul class="keywords">
-            <li>Go</li>
-            <li>QA Tooling</li>
-            <li>Oracles</li>
-            <li>Smart Contracts</li>
-            <li>Web3</li>
-            <li>Automation</li>
-          </ul>
-          <div class="item">
-            <div class="summary"><p>Contributed to QA tooling initiatives to improve reliability and coverage for Chainlink’s oracle network infrastructure.</p></div>
-            <ul class="highlights">
-              <li><p>Wrote automation tests and assisted in building reusable tooling in Go for oracle validation</p></li>
-              <li><p>Collaborated with engineers to expand test coverage and document edge cases for smart contract data feeds</p></li>
-              <li><p>Gained direct exposure to Chainlink’s oracle architecture and decentralized node interactions</p></li>
-            </ul>
-          </div>
-        </section>
-        <section class="project-item">
-          <input id="project-item-3" type="checkbox" class="toggle-item" checked="checked" />
-          <label for="project-item-3"></label>
-    
-          <header class="clear">
-            <div class="position">Government Client | Census Web Application</div>
-            <div class="company">Slalom Build</div>
-            <div class="date">
-              <span class="startDate">Jan 2024</span>
-              <span class="endDate">- May 2024</span>
-            </div>
-          </header>
-          
-          <span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Melbourne, Australia</span>
-    			</span>
-          
-          <ul class="keywords">
-            <li>Selenium</li>
-            <li>Java</li>
-            <li>API Testing</li>
-            <li>Postman</li>
-            <li>React</li>
-            <li>AWS</li>
-            <li>JIRA</li>
-          </ul>
-          <div class="item">
-            <div class="summary"><p>Quality Engineer tasked with ensuring the reliability of a critical nationwide census web application used by over 20 million users.</p></div>
-            <ul class="highlights">
-              <li><p>Lead Quality Engineer for the functional testing team ensuring that features were built to a high standard</p></li>
-              <li><p>Coached developers to be able to build reliably to handle high peak loads and prevent downtime</p></li>
-              <li><p>Developed robust test automation frameworks leveraging Selenium, guaranteeing smooth performance of the census form during critical user periods</p></li>
-            </ul>
-          </div>
-        </section>
-        <section class="project-item">
-          <input id="project-item-4" type="checkbox" class="toggle-item" checked="checked" />
-          <label for="project-item-4"></label>
-    
-          <header class="clear">
-            <div class="position">Financial Services Client | Engagement Application</div>
-            <div class="company">Slalom Build</div>
-            <div class="date">
-              <span class="startDate">Jan 2023</span>
-              <span class="endDate">- Dec 2023</span>
-            </div>
-          </header>
-          
-          <span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Melbourne, Australia</span>
-    			</span>
-          
-          <ul class="keywords">
-            <li>Specflow</li>
-            <li>C#</li>
-            <li>.NET</li>
-            <li>API Testing</li>
-            <li>TypeScript</li>
-            <li>JavaScript</li>
-            <li>Postman</li>
-            <li>Playwright</li>
-            <li>Appium</li>
-            <li>React</li>
-            <li>GitLab</li>
-            <li>AWS</li>
-            <li>JIRA</li>
-          </ul>
-          <div class="item">
-            <div class="summary"><p>Led the quality modernisation effort for a mobile application and front-end web application using a behaviour-driven framework.</p></div>
-            <ul class="highlights">
-              <li><p>Led a Quality Engineering team to maintain quality standards and hit all release deadlines</p></li>
-              <li><p>Built a custom shippable back-end API testing template for use in all the client's back-end repositories</p></li>
-              <li><p>Coached developers to be able to add their own tests and create a cohesive quality-driven team</p></li>
-              <li><p>Demoed new features to the wider client team in their company wide showcase calls</p></li>
-            </ul>
-          </div>
-        </section>
-        <section class="project-item">
-          <input id="project-item-5" type="checkbox" class="toggle-item" checked="checked" />
-          <label for="project-item-5"></label>
-    
-          <header class="clear">
-            <div class="position">Retail Client | Merchant Web Application</div>
-            <div class="company">Slalom Build</div>
-            <div class="date">
-              <span class="startDate">Jun 2022</span>
-              <span class="endDate">- Dec 2022</span>
-            </div>
-          </header>
-          
-          <span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Melbourne, Australia</span>
-    			</span>
-          
-          <ul class="keywords">
-            <li>Python</li>
-            <li>Playwright</li>
-            <li>React</li>
-            <li>TypeScript</li>
-            <li>JavaScript</li>
-            <li>GitLab</li>
-            <li>AWS</li>
-            <li>JIRA</li>
-          </ul>
-          <div class="item">
-            <div class="summary"><p>Led the quality modernisation effort for a front-end web application by utilising Playwright to overhaul the current test automation framework.</p></div>
-            <ul class="highlights">
-              <li><p>Established and implemented best practices for the development and pipeline processes to ensure that the highest standards of quality were met throughout this and future projects</p></li>
-              <li><p>Utilised AWS Cloudwatch to set up monitoring and alerting for performance triggers</p></li>
-            </ul>
-          </div>
-        </section>
-        <section class="project-item">
-          <input id="project-item-6" type="checkbox" class="toggle-item" checked="checked" />
-          <label for="project-item-6"></label>
-    
-          <header class="clear">
-            <div class="position">Retail Client | Notification Service</div>
-            <div class="company">Slalom Build</div>
-            <div class="date">
-              <span class="startDate">Mar 2022</span>
-              <span class="endDate">- Jun 2022</span>
-            </div>
-          </header>
-          
-          <span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Melbourne, Australia</span>
-    			</span>
-          
-          <ul class="keywords">
-            <li>Python</li>
-            <li>Gmail API</li>
-            <li>PyTest</li>
-            <li>Twilio</li>
-            <li>AWS</li>
-            <li>JIRA</li>
-          </ul>
-          <div class="item">
-            <div class="summary"><p>Directed the quality strategy and implementation for a notification service modernisation project, overseeing the overhaul of the way emails and text messages are sent at large scale business entities.</p></div>
-            <ul class="highlights">
-              <li><p>Developed custom python scripts to programatically access a test gmail and twilio inboxes to validate the successful sending of email and text messages</p></li>
-              <li><p>Integrated the custom tests with the CI/CD pipelines to optimise test automation in the software development lifecycle</p></li>
-            </ul>
-          </div>
-        </section>
-        <section class="project-item">
-          <input id="project-item-7" type="checkbox" class="toggle-item" checked="checked" />
-          <label for="project-item-7"></label>
-    
-          <header class="clear">
-            <div class="position">Retail Client | Data Platform</div>
-            <div class="company">Slalom Build</div>
-            <div class="date">
-              <span class="startDate">Jan 2022</span>
-              <span class="endDate">- Mar 2022</span>
-            </div>
-          </header>
-          
-          <span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Melbourne, Australia</span>
-    			</span>
-          
-          <ul class="keywords">
-            <li>DBT</li>
-            <li>DBT Cloud</li>
-            <li>SQL</li>
-            <li>Snowflake</li>
-            <li>AWS</li>
-            <li>DBeaver</li>
-            <li>GitLab</li>
-            <li>JIRA</li>
-          </ul>
-          <div class="item">
-            <div class="summary"><p>Coordinated the architecture, design, and implementation of a data quality strategy for a modernised analytics platform and services on AWS Cloud in a cross-functional team. This enabled the agency to offer reliable analytics as a shared service to customers through the use of native and 3rd party components.</p></div>
-            <ul class="highlights">
-              <li><p>Solidified my understanding of best quality practices in data-driven projects</p></li>
-              <li><p>Implemented modern data quality checks in the CI/CD pipelines</p></li>
-            </ul>
-          </div>
-        </section>
-        <section class="project-item">
-          <input id="project-item-8" type="checkbox" class="toggle-item" checked="checked" />
-          <label for="project-item-8"></label>
-    
-          <header class="clear">
-            <div class="position">Oil &amp; Gas Client | Site Owner Web Application</div>
-            <div class="company">Slalom Build</div>
-            <div class="date">
-              <span class="startDate">Aug 2021</span>
-              <span class="endDate">- Dec 2021</span>
-            </div>
-          </header>
-          
-          <span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Melbourne, Australia</span>
-    			</span>
-          
-          <ul class="keywords">
-            <li>Cypress</li>
-            <li>TypeScript</li>
-            <li>JavaScript</li>
-            <li>Azure</li>
-            <li>AWS</li>
-            <li>JIRA</li>
-          </ul>
-          <div class="item">
-            <div class="summary"><p>Led the development and implementation of a quality strategy for a consolidated front-end web application for physical site owners, managing testing, defect identification, and cross-functional collaboration for successful delivery.</p></div>
-          </div>
-        </section>
-        <section class="project-item">
-          <input id="project-item-9" type="checkbox" class="toggle-item" checked="checked" />
-          <label for="project-item-9"></label>
-    
-          <header class="clear">
-            <div class="position">myWizardAiOps | Automated Ticketing Platform</div>
-            <div class="company">Accenture</div>
-            <div class="date">
-              <span class="startDate">Aug 2019</span>
-              <span class="endDate">- Aug 2021</span>
-            </div>
-          </header>
-          
-          <span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Melbourne, Australia</span>
-    			</span>
-          
-          <ul class="keywords">
-            <li>Cypress</li>
-            <li>TypeScript</li>
-            <li>JavaScript</li>
-            <li>AWS</li>
-            <li>JIRA</li>
-          </ul>
-          <div class="item">
-            <div class="summary"><p>Led a Quality Engineering team tasked with the creation and implementation of best Quality Engineering practices for an internal Automated Ticket resolution SaaS product which Accenture sells to clients.</p></div>
-          </div>
-        </section>
-        <section class="project-item">
-          <input id="project-item-10" type="checkbox" class="toggle-item" checked="checked" />
-          <label for="project-item-10"></label>
-    
-          <header class="clear">
-            <div class="position">Government Client | Systems Tester</div>
-            <div class="company">Accenture</div>
-            <div class="date">
-              <span class="startDate">Mar 2019</span>
-              <span class="endDate">- Aug 2019</span>
-            </div>
-          </header>
-          
-          <span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Melbourne, Australia</span>
-    			</span>
-          
-          <ul class="keywords">
-            <li>Manual Testing</li>
-            <li>Test Plans</li>
-            <li>Documentation</li>
-            <li>Test Cases</li>
-            <li>Agile</li>
-            <li>JIRA</li>
-          </ul>
-          <div class="item">
-            <div class="summary"><p>Systems tester involved in managing release processes and working in an agile environment. Tasked with manual testing and creating test plans and test documentation to ensure government standards and release deadlines are met.</p></div>
-          </div>
-        </section>
-        <section class="project-item">
-          <input id="project-item-11" type="checkbox" class="toggle-item" checked="checked" />
-          <label for="project-item-11"></label>
-    
-          <header class="clear">
-            <div class="position">Summit Participant</div>
-            <div class="company">Engineers Without Borders Australia</div>
-            <div class="date">
-              <span class="startDate">Jun 2018</span>
-              <span class="endDate">- Jul 2018</span>
-            </div>
-          </header>
-          
-          <span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Kuching, Malaysia</span>
-    			</span>
-          
-          <ul class="keywords">
-            <li>Volunteering</li>
-            <li>Thesis</li>
-            <li>Human-Centred Design</li>
-          </ul>
-          <div class="item">
-            <div class="summary"><p>Undertook a humanitarian engineering trip to Borneo to further my human-centred design skills and cultural awareness.</p></div>
-            <ul class="highlights">
-              <li><p>Conducted as part of my honours thesis titled “Optimisation of off-grid solar photovoltaic systems in developing areas”</p></li>
-            </ul>
-          </div>
-        </section>
-      </section>
-    </section>
-    <section class="section">
-      <header>
-        <h2 class='section-title'>Education <span class="item-count">(2)</span></h2>
+        <h2 class='section-title'>Education <span class="item-count">(1)</span></h2>
       </header>
     
       <section id="education">
         <section class="education-item">
+          <input id="education-item-0" type="checkbox" class="toggle-item" checked="checked" />
+          <label for="education-item-0"></label>
           <header class="clear">
               <div class="studyType">
                 Bachelor of Engineering (Honours)
@@ -1638,41 +1335,14 @@ section .location {
             <div class='gpa'>
               <strong> GPA:</strong> <span>6.3/7.0</span>
             </div>
-          </div>
-        </section>
-        <section class="education-item">
-          <header class="clear">
-              <div class="studyType">
-                Study Abroad
-              </div>
-              <div class="area">
-                Engineering Exchange Program
-              </div>
-              <div class="institution">
-                The University of Wisconsin-Madison
-              </div>
-              <div class="date">
-              <span class="startDate">
-                2017
-              </span>
-              <span class="endDate">
-                - 2017
-              </span>
-             </div>
-          </header>
-    
-    			<div class="location">
-    			</div>
-    
-    
-          <div class="item">
+            <div class="summary"><p>Exchange semester at the University of Wisconsin-Madison (2017). Awarded a New Colombo Plan Scholarship.</p></div>
           </div>
         </section>
       </section>
     </section>
     <section class="section">
       <header>
-        <h2 class='section-title'>Awards</h2>
+        <h2 class='section-title'>Certifications &amp; Awards</h2>
       </header>
       <section id="awards">
         <section class="award-item">
@@ -1680,10 +1350,7 @@ section .location {
           <header class="clear">
             <div class="header-left">
               <div class="title">
-                Certified Solutions Architect – Associate
-              </div>
-              <div class="awarder">
-                AWS
+                AWS Certified Solutions Architect – Associate
               </div>
             </div>
           </header>
@@ -1696,10 +1363,7 @@ section .location {
           <header class="clear">
             <div class="header-left">
               <div class="title">
-                Certified Cloud Practitioner
-              </div>
-              <div class="awarder">
-                AWS
+                AWS Certified Cloud Practitioner
               </div>
             </div>
           </header>
@@ -1712,10 +1376,7 @@ section .location {
           <header class="clear">
             <div class="header-left">
               <div class="title">
-                Certified Professional Certification
-              </div>
-              <div class="awarder">
-                ICAgile
+                ICAgile Certified Professional
               </div>
             </div>
           </header>
@@ -1730,16 +1391,13 @@ section .location {
           <header class="clear">
             <div class="header-left">
               <div class="title">
-                2 x Slalom Build Team Mogul
-              </div>
-              <div class="awarder">
-                Slalom Build
+                Runner-up, LI.FI AI Vibe-A-Thon (32 teams)
               </div>
             </div>
           </header>
           
           <div class="item">
-              <div class="summary"><p>Awarded to members of the best performing Slalom Build team over the quarter</p></div>
+              <div class="summary"><p>Co-built an AI support agent to help partners troubleshoot cross-chain transactions faster</p></div>
           </div>
         </section>
         <section class="award-item">
@@ -1749,35 +1407,13 @@ section .location {
           <header class="clear">
             <div class="header-left">
               <div class="title">
-                New Colombo Plan Scholarship
-              </div>
-              <div class="awarder">
-                The Australian National University
+                Slalom Build Team Mogul (twice)
               </div>
             </div>
           </header>
           
           <div class="item">
-              <div class="summary"><p>Due to my high academic standing, I have received a New Colombo Plan Scholarship valued at $3,000 from the Australian National University</p></div>
-          </div>
-        </section>
-        <section class="award-item">
-            <input id="award-item-5" type="checkbox" class="toggle-item" checked="checked"/>
-            <label for="award-item-5"></label>
-    
-          <header class="clear">
-            <div class="header-left">
-              <div class="title">
-                Honours Thesis
-              </div>
-              <div class="awarder">
-                The Australian National University
-              </div>
-            </div>
-          </header>
-          
-          <div class="item">
-              <div class="summary"><p>Completed an honours thesis titled “Optimisation of off-grid solar photovoltaic systems in developing areas”</p></div>
+              <div class="summary"><p>Awarded to the best-performing team of the quarter</p></div>
           </div>
         </section>
       </section>
@@ -1794,7 +1430,6 @@ section .location {
           <div class="item">
             <div class="level fluency native speaker">
               <em>Native Speaker</em>
-              <div class="bar"></div>
             </div>
           </div>
         </div>
@@ -1805,7 +1440,6 @@ section .location {
           <div class="item">
             <div class="level fluency beginner">
               <em>Beginner</em>
-              <div class="bar"></div>
             </div>
           </div>
         </div>
