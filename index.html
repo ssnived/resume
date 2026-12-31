@@ -242,7 +242,6 @@ section .location {
 
 #header > #profiles,
 #header > #contact,
-#skills,
 #languages,
 #interests {
   display: -webkit-box;
@@ -375,7 +374,7 @@ section .location {
 .institution::before,
 .organization::before,
 .awarder::before {
-  content: "at ";
+  content: "| ";
 }
 
 .studyType + .area::before {
@@ -526,16 +525,49 @@ section .location {
   color: #2291c3;
 }
 
-#languages .item,
-#skills .item,
 #interests .item {
   width: 15em;
   /* padding: 0 0.5em 0.5em 0; */
   border-bottom: none;
 }
 
+/* Skills: one row per group, name on the left and boxes on the right,
+   on the web page and in the PDF. Phones get a narrower name column. */
+#skills .item {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 0.4em;
+}
+
+#skills .item .name {
+  flex: 0 0 7.2em;
+  font-size: 1rem;
+}
+
 #skills .item .keywords {
-  width: 12em;
+  margin: 0;
+}
+
+@media print, screen and (min-width: 602px) {
+  #skills .item .name {
+    flex-basis: 9.6em;
+  }
+}
+
+/* Languages: side by side on one line */
+#languages .display {
+  display: flex;
+  align-items: baseline;
+  margin-right: 2em;
+}
+
+#languages .language {
+  margin-right: 0.4em;
+  font-size: 1rem;
+}
+
+#languages .level {
+  margin-bottom: 0;
 }
 
 /* Skill chart */
@@ -679,12 +711,6 @@ section .location {
     opacity: 1;
     transition: all 0.5s linear;
   }
-  .company::before,
-  .institution::before,
-  .organization::before,
-  .awarder::before {
-    content: "| ";
-  }
   .header-left {
     float: left;
     width: 70%;
@@ -708,20 +734,12 @@ section .location {
     -ms-word-wrap: break-word;
     word-wrap: break-word;
     line-height: 1.25;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
   @page {
     margin: 1cm 1.4cm;
     size: 21cm 29.7cm;
-  }
-  .company::before,
-  .institution::before,
-  .organization::before,
-  .awarder::before {
-    content: "at ";
-  }
-  .main-summary {
-    padding: 0;
-    background: transparent;
   }
   .section {
     margin: 0.8rem 0;
@@ -754,24 +772,13 @@ section .location {
   }
   ul.keywords li,
   ul.courses li {
-    margin: 0;
-    padding: 0;
-    font-size: 0.8rem;
-    background: transparent;
-  }
-  ul.keywords li::after,
-  ul.courses li::after {
-    padding: 0 0 0 0.1rem;
-    content: " |";
+    margin: 1px 2px 2px 0;
+    padding: 2px 4px 3px;
   }
   ul.keywords::before,
   ul.courses::before {
     font-size: 0.8rem;
     font-weight: 600;
-  }
-  #skills .item {
-    width: calc(100% / 3);
-    padding: 0;
   }
   .highlights {
     margin: 0.5em 0 0 0;
@@ -788,14 +795,6 @@ section .location {
   }
   ul.courses::before {
     content: "Major courses: ";
-  }
-  ul.keywords li:last-of-type::after,
-  ul.courses li:last-of-type::after {
-    content: "";
-  }
-  .level em {
-    font-style: normal;
-    padding: 0.1em 0;
   }
   .level .bar {
     display: none;
@@ -820,8 +819,19 @@ section .location {
     vertical-align: -0.125em;
     content: "";
     background: center / contain no-repeat;
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
+  }
+  /* Same widths as the icon font, so the spacing matches the web page */
+  .fa-mobile-alt::before {
+    width: 0.625em;
+  }
+  .fa-map-marker-alt::before {
+    width: 0.75em;
+  }
+  .fa-linkedin::before {
+    width: 0.875em;
+  }
+  .fa-github::before {
+    width: 0.97em;
   }
   .fa-envelope::before {
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath fill='%2340484f' d='M464 64H48C21.49 64 0 85.49 0 112v288c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm0 48v40.805c-22.422 18.259-58.168 46.651-134.587 106.49-16.841 13.247-50.201 45.072-73.413 44.701-23.208.375-56.579-31.459-73.413-44.701C106.18 199.465 70.425 171.067 48 152.805V112h416zM48 400V214.398c22.914 18.251 55.409 43.862 104.938 82.646 21.857 17.205 60.134 55.186 103.062 54.955 42.717.231 80.509-37.199 103.053-54.947 49.528-38.783 82.032-64.401 104.947-82.653V400H48z'/%3E%3C/svg%3E");
@@ -848,6 +858,7 @@ section .location {
   }
   .main-summary {
     margin-top: 0.6rem;
+    padding: 0.7em 0.9em;
   }
 
   /* Flex, not floats or positioning, so the PDF keeps its text in reading
@@ -877,7 +888,7 @@ section .location {
     margin-left: auto;
     padding: 0;
     font-weight: 600;
-    color: #40484f;
+    color: #000;
   }
 
   /* Keep each job, and each bullet, on one page */
@@ -890,53 +901,12 @@ section .location {
     margin-bottom: 0.25em;
   }
 
-  /* One line per skill group */
-  #skills {
-    display: block;
-  }
   #skills .item {
-    display: flex;
-    align-items: baseline;
-    width: auto;
-    margin-bottom: 0.2em;
-  }
-  #skills .item .name {
-    flex: 0 0 9.6em;
-    font-size: 1rem;
-  }
-  #skills .item .keywords {
-    width: auto;
-    margin: 0;
-  }
-  #skills .keywords li {
-    font-size: 0.95rem;
-    line-height: 1.3;
-    color: inherit;
-  }
-  /* The first two skill groups stand out */
-  #skills .item:nth-child(-n + 2) .keywords li {
-    font-weight: 600;
-    color: #2c5777;
+    margin-bottom: 0.3em;
   }
 
   .award-item {
     margin-bottom: 0.2em !important;
-  }
-
-  #languages .display {
-    display: flex;
-    align-items: baseline;
-    margin-right: 2em;
-  }
-  #languages .language {
-    font-size: 1rem;
-    margin-right: 0.4em;
-  }
-  #languages .item {
-    width: auto;
-  }
-  .level {
-    margin-bottom: 0;
   }
 }
 
@@ -974,7 +944,7 @@ section .location {
     			<div class="username">
     				<span class="fab fa-linkedin linkedin social"></span>
     				<span class="url">
-    					<a target="_blank" href="https://www.linkedin.com/in/nived-subbarayan/">linkedin.com/in/nived-subbarayan</a>
+    					<a target="_blank" href="https://www.linkedin.com/in/nived-subbarayan/">Nived Subbarayan</a>
     				</span>
     			</div>
     		</div>
@@ -982,7 +952,7 @@ section .location {
     			<div class="username">
     				<span class="fab fa-github github social"></span>
     				<span class="url">
-    					<a target="_blank" href="https://github.com/ssnived">github.com/ssnived</a>
+    					<a target="_blank" href="https://github.com/ssnived">Nived Subbarayan</a>
     				</span>
     			</div>
     		</div>
