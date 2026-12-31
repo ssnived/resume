@@ -35,6 +35,8 @@
         "Oh My Pi (OMP)",
         "MCP",
         "AI Agents",
+        "AI Harnesses",
+        "AI Orchestration",
         "Claude Agent SDK",
         "Claude API",
         "Agentic Workflows",
@@ -74,12 +76,16 @@
       "name": "Test Automation",
       "keywords": [
         "Playwright",
+        "Vitest",
+        "k6",
+        "Bruno",
+        "Allure",
+        "Stryker",
         "Cypress",
-        "Selenium",
-        "Appium",
         "PyTest",
         "Postman",
-        "SpecFlow"
+        "Selenium",
+        "Appium"
       ]
     },
     {
@@ -101,21 +107,27 @@
         "GitHub Actions",
         "GitLab",
         "Docker",
+        "Kubernetes",
+        "Helm",
         "AWS",
         "Azure",
         "Grafana",
+        "Linear",
         "Jira"
       ]
     },
     {
       "name": "Data",
       "keywords": [
+        "Snowflake",
+        "dbt",
+        "Superset",
+        "OpenMetadata",
+        "Prisma",
         "PostgreSQL",
         "MySQL",
         "MongoDB",
-        "Redis",
-        "Snowflake",
-        "dbt"
+        "Redis"
       ]
     },
     {
@@ -123,11 +135,13 @@
       "keywords": [
         "TypeScript",
         "Python",
+        "Rust",
+        "Go",
         "JavaScript",
         "Java",
         "C#",
-        "Go",
-        "SQL"
+        "SQL",
+        "Bash"
       ]
     }
   ],
