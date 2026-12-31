@@ -8,7 +8,8 @@
     "resumed-cli": "^2.1.9"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "resume export index.html --theme stackoverflow --format html && resume export Nived_Subbarayan_Resume.pdf --theme stackoverflow --format pdf",
+    "test": "resume validate"
   },
   "repository": {
     "type": "git",
